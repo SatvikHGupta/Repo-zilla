@@ -1,0 +1,53 @@
+# RepoZilla robots.txt
+# The search page, repository panels and domain pages are endless combinations of the same app: a crawler that follows them loads the whole app
+# again for each one. They are not for crawlers. The pages worth indexing (home, domains overview, about, contact, terms, privacy) stay open.
+
+User-agent: *
+Disallow: /search
+Disallow: /repo/
+Disallow: /domains/
+Allow: /
+Crawl-delay: 10
+
+# AI assistants and AI search: allowed. The site is a single-page app, so all they get is the small app shell; the catalog loads in the browser.
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: meta-externalfetcher
+User-agent: Amzn-User
+User-agent: YouBot
+Allow: /
+
+# AI training crawlers and scrapers: not allowed anywhere.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: ExaBot
+User-agent: ExaSearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: PetalBot
+User-agent: Scrapy
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: DataForSeoBot
+User-agent: BLEXBot
+Disallow: /
